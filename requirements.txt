@@ -20,9 +20,4 @@ pyquaternion
 efficientnet_pytorch
 scikit_learn
 python-lzf
-
-
-
-causal_conv1d-1.5.0.post7+cu12torch2.3cxx11abiFALSE-cp311-cp311-linux_x86_64.whl
-mamba_ssm-2.2.3.post2+cu12torch2.3cxx11abiFALSE-cp311-cp311-linux_x86_64.whl
-
+torchinfo
